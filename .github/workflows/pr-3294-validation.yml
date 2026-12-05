@@ -17,7 +17,7 @@ jobs:
   validate:
     name: Targeted rule validation (Node ${{ matrix.node }})
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
@@ -31,6 +31,8 @@ jobs:
           node-version: ${{ matrix.node }}
       - name: Install dependencies
         run: npm install --legacy-peer-deps
+      - name: Build package and generate type definitions
+        run: npm run build
       - name: TypeScript type check
         run: npm run tsc
       - name: Rule unit tests
