@@ -935,8 +935,7 @@ tester.run('v-if-else-key', rule, {
           endColumn: 56
         }
       ]
-    }
-,
+    },
     {
       filename: 'test.vue',
       code: `
