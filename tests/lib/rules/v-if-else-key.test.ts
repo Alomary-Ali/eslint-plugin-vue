@@ -269,7 +269,7 @@ tester.run('v-if-else-key', rule, {
           </div>
         </template>
       `
-    },
+    }
   ],
   invalid: [
     {
